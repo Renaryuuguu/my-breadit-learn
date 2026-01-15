@@ -1,11 +1,12 @@
+import Link from 'next/link'
+
 import { Icons } from '@/components/Icon'
 import { buttonVariants } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
-import Link from 'next/link'
 
 const NavBar = () => {
   return (
-    <div className="fixed inset-x-0 top-0 h-fit">
+    <div className="fixed inset-x-0 top-0 h-fit bg-sidebar">
       <div
         className={cn(
           'container max-w-7xl h-full mx-auto',

@@ -1,7 +1,10 @@
-import { cn } from '@/lib/utils'
-import './globals.css'
 import { Inter } from 'next/font/google'
+import { Toaster } from 'sonner'
+
 import NavBar from '@/components/NavBar'
+import { cn } from '@/lib/utils'
+
+import './globals.css'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -17,6 +20,8 @@ export default function RootLayout({
         <NavBar />
         <div className="container max-w-7xl mx-auto h-full pt-12"></div>
         {children}
+
+        <Toaster richColors closeButton />
       </body>
     </html>
   )
