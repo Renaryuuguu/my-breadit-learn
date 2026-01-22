@@ -21,10 +21,11 @@ const UserAuthForm: FC<HTMLAttributes<HTMLDivElement>> = ({
 
     try {
       await signIn('google')
-    } catch (error) {
+    } catch (e) {
       toast.error('Error', {
         description: 'There was an error logging in with Google',
       })
+      console.log(e)
     } finally {
       setIsLoading(false)
     }

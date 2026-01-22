@@ -1,3 +1,4 @@
+import { ChevronLeft } from 'lucide-react'
 import Link from 'next/link'
 import type { FC } from 'react'
 
@@ -15,6 +16,7 @@ const page: FC = ({}) => {
         )}
       >
         <Link href="/" className={cn(buttonVariants(), 'self-start -mt-20')}>
+          <ChevronLeft className="mr-2 w-4 h-4" />
           Home
         </Link>
         <SignIn />

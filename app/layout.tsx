@@ -11,16 +11,19 @@ const inter = Inter({
 })
 export default function RootLayout({
   children,
+  authModal,
 }: Readonly<{
   children: React.ReactNode
+  authModal: React.ReactNode
 }>) {
   return (
     <html lang="en" className={cn('dark antialiased', inter.className)}>
       <body className="min-h-screen pt-12 antialiased">
         <NavBar />
-        <div className="container max-w-7xl mx-auto h-full pt-12"></div>
-        {children}
-
+        {authModal}
+        <div className="container max-w-7xl mx-auto h-full pt-12">
+          {children}
+        </div>
         <Toaster richColors closeButton />
       </body>
     </html>
